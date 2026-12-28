@@ -1,0 +1,211 @@
+[
+  {
+    "time": "2026-12-14T09:00:15Z",
+    "source": "Windows",
+    "host": "FIN-07",
+    "ip": "192.0.2.18",
+    "user": "maya",
+    "code": 4625
+  },
+  {
+    "time": "2026-12-14T09:01:15Z",
+    "source": "Windows",
+    "host": "FIN-07",
+    "ip": "192.0.2.18",
+    "user": "maya",
+    "code": 4625
+  },
+  {
+    "time": "2026-12-14T09:02:15Z",
+    "source": "Windows",
+    "host": "FIN-07",
+    "ip": "192.0.2.18",
+    "user": "maya",
+    "code": 4625
+  },
+  {
+    "time": "2026-12-14T09:03:15Z",
+    "source": "Windows",
+    "host": "FIN-07",
+    "ip": "192.0.2.18",
+    "user": "maya",
+    "code": 4625
+  },
+  {
+    "time": "2026-12-14T09:04:15Z",
+    "source": "Windows",
+    "host": "FIN-07",
+    "ip": "192.0.2.18",
+    "user": "maya",
+    "code": 4625
+  },
+  {
+    "time": "2026-12-14T09:05:15Z",
+    "source": "Windows",
+    "host": "FIN-07",
+    "ip": "192.0.2.18",
+    "user": "maya",
+    "code": 4624
+  },
+  {
+    "time": "2026-12-14T09:00:32Z",
+    "source": "Linux",
+    "host": "ops-02",
+    "ip": "198.51.100.9",
+    "user": "backup",
+    "result": "failed"
+  },
+  {
+    "time": "2026-12-14T09:01:32Z",
+    "source": "Linux",
+    "host": "ops-02",
+    "ip": "198.51.100.9",
+    "user": "backup",
+    "result": "failed"
+  },
+  {
+    "time": "2026-12-14T09:02:32Z",
+    "source": "Linux",
+    "host": "ops-02",
+    "ip": "198.51.100.9",
+    "user": "backup",
+    "result": "failed"
+  },
+  {
+    "time": "2026-12-14T09:03:32Z",
+    "source": "Linux",
+    "host": "ops-02",
+    "ip": "198.51.100.9",
+    "user": "backup",
+    "result": "failed"
+  },
+  {
+    "time": "2026-12-14T09:04:32Z",
+    "source": "Linux",
+    "host": "ops-02",
+    "ip": "198.51.100.9",
+    "user": "backup",
+    "result": "failed"
+  },
+  {
+    "time": "2026-12-14T09:03:10Z",
+    "source": "Firewall",
+    "host": "ops-02",
+    "ip": "203.0.113.8",
+    "action": "deny",
+    "port": 80
+  },
+  {
+    "time": "2026-12-14T09:03:11Z",
+    "source": "Firewall",
+    "host": "ops-02",
+    "ip": "203.0.113.8",
+    "action": "deny",
+    "port": 443
+  },
+  {
+    "time": "2026-12-14T09:03:12Z",
+    "source": "Firewall",
+    "host": "ops-02",
+    "ip": "203.0.113.8",
+    "action": "deny",
+    "port": 22
+  },
+  {
+    "time": "2026-12-14T09:03:13Z",
+    "source": "Firewall",
+    "host": "ops-02",
+    "ip": "203.0.113.8",
+    "action": "deny",
+    "port": 25
+  },
+  {
+    "time": "2026-12-14T09:01:18Z",
+    "source": "Mail",
+    "user": "maya",
+    "subject": "Review your payroll changes",
+    "from": "hr@office.example",
+    "reply": "info@external.example",
+    "link": "https://review.invalid/payroll"
+  },
+  {
+    "time": "2026-12-14T09:00:45Z",
+    "source": "Linux",
+    "host": "ops-01",
+    "ip": "192.0.2.30",
+    "user": "dev",
+    "result": "accepted"
+  },
+  {
+    "time": "2026-12-14T09:01:45Z",
+    "source": "Linux",
+    "host": "ops-01",
+    "ip": "192.0.2.30",
+    "user": "dev",
+    "result": "accepted"
+  },
+  {
+    "time": "2026-12-14T09:02:45Z",
+    "source": "Linux",
+    "host": "ops-01",
+    "ip": "192.0.2.30",
+    "user": "dev",
+    "result": "accepted"
+  },
+  {
+    "time": "2026-12-14T09:03:45Z",
+    "source": "Linux",
+    "host": "ops-01",
+    "ip": "192.0.2.30",
+    "user": "dev",
+    "result": "accepted"
+  },
+  {
+    "time": "2026-12-14T09:04:45Z",
+    "source": "Linux",
+    "host": "ops-01",
+    "ip": "192.0.2.30",
+    "user": "dev",
+    "result": "accepted"
+  },
+  {
+    "time": "2026-12-14T09:05:45Z",
+    "source": "Linux",
+    "host": "ops-01",
+    "ip": "192.0.2.30",
+    "user": "dev",
+    "result": "accepted"
+  },
+  {
+    "time": "2026-12-14T09:06:45Z",
+    "source": "Linux",
+    "host": "ops-01",
+    "ip": "192.0.2.30",
+    "user": "dev",
+    "result": "accepted"
+  },
+  {
+    "time": "2026-12-14T09:07:45Z",
+    "source": "Linux",
+    "host": "ops-01",
+    "ip": "192.0.2.30",
+    "user": "dev",
+    "result": "accepted"
+  },
+  {
+    "time": "2026-12-14T09:08:45Z",
+    "source": "Linux",
+    "host": "ops-01",
+    "ip": "192.0.2.30",
+    "user": "dev",
+    "result": "accepted"
+  },
+  {
+    "time": "2026-12-14T09:09:45Z",
+    "source": "Linux",
+    "host": "ops-01",
+    "ip": "192.0.2.30",
+    "user": "dev",
+    "result": "accepted"
+  }
+]

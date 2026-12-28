@@ -1,0 +1,7 @@
+From: Payroll <payroll@office.example>
+Reply-To: help@outside.example
+To: maya@office.example
+Subject: Review your payroll details
+Content-Type: text/html; charset=utf-8
+
+<p>Review your <a href="https://review.invalid/check">payroll changes</a>.</p>
